@@ -1,0 +1,26 @@
+# ── Python ────────────────────────────────────────
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# ── Bases de datos locales ─────────────────────────
+*.db
+*.sqlite3
+
+# ── Variables de entorno (NUNCA subir al repo) ─────
+.env
+*.env
+
+# ── Node / Frontend ────────────────────────────────
+node_modules/
+dist/
+.DS_Store
+
+# ── Editores ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
